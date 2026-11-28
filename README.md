@@ -18,6 +18,26 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg" />
+    <img src="assets/terminal-dark.svg" alt="Om Panchal — Live Project Telemetry Terminal" width="850" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub><a href="#professional-summary">Summary</a> · <a href="#experience">Experience</a> · <a href="#featured-engineering-projects">Projects</a> · <a href="#technical-skills">Skills</a> · <a href="#education-certifications--honors">Credentials</a> · <a href="https://iit-test-wms-ui.pages.dev/">Live WMS Demo ↗</a></sub>
+</p>
+
+---
+
+### How I Build
+
+* **Zero-Fluff Systems:** Whether it's a sub-15ms static MCP radar (`AgentWire`) or a row-locked Django warehouse (`WMS Control`), I optimize for speed, correctness, and clean failure handling.
+* **AI Verified by Hand:** I build multi-model AI tooling (`FreeLLM Hub`, `Azure SIEM + LLM`) and back every production app with automated unit and Playwright E2E tests.
+* **Bridge Worlds:** Comfortable moving from **Three.js WebGL &amp; AutoCAD/Blender scripts** (`ArchStudio PRO`) to **cloud security** (`KeySpect`, `Azure Sentinel`) and **full-stack Django/React**.
+
 ---
 
 ### Professional Summary
@@ -107,5 +127,5 @@
 </p>
 
 <p align="center">
-  <sub>© 2026 Om Panchal · Open to high-impact Full-Stack, AI &amp; Security Engineering roles.</sub>
+  <sub>© 2026 Om Panchal · Built in Mumbai with TypeScript, Python, Three.js, and too much coffee.</sub>
 </p>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="196" viewBox="0 0 850 196" role="img" aria-labelledby="term-l-t term-l-d">
+  <title id="term-l-t">Om Panchal — Developer Terminal (Light)</title>
+  <desc id="term-l-d">Live engineering telemetry across Om Panchal's flagship projects.</desc>
+  <defs>
+    <style>
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="848" height="194" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="32" rx="14" fill="#f1f5f9" />
+  <rect x="1" y="20" width="848" height="13" fill="#f1f5f9" />
+  <line x1="1" y1="33" x2="849" y2="33" stroke="#cbd5e1" stroke-width="1" />
+
+  <!-- Window dots -->
+  <circle cx="22" cy="17" r="5" fill="#ef4444" />
+  <circle cx="38" cy="17" r="5" fill="#f59e0b" />
+  <circle cx="54" cy="17" r="5" fill="#10b981" />
+  <text x="425" y="21" text-anchor="middle" fill="#475569" font-size="11" class="mono">om@studio — zsh — ./telemetry --projects</text>
+
+  <!-- Terminal lines -->
+  <text x="22" y="58" fill="#047857" font-size="12" font-weight="700" class="mono">$ ./omi811 --status</text>
+  <text x="22" y="82" fill="#1d4ed8" font-size="11.5" class="mono">[WMS]   5x5 shuttle floor live · select_for_update() · 10/10 tests green</text>
+  <text x="22" y="102" fill="#4338ca" font-size="11.5" class="mono">[3D]    ArchStudio PRO · ACESFilmic PBR + QEM · DXF/bpy/ms/rb · 26 tests</text>
+  <text x="22" y="122" fill="#b45309" font-size="11.5" class="mono">[AI]    FreeLLM Hub (42+ models) · AgentWire (3,185+ MCPs, sub-15ms load)</text>
+  <text x="22" y="142" fill="#be185d" font-size="11.5" class="mono">[SEC]   Azure Sentinel SIEM + KeySpect scanner · IJRASET61367 published</text>
+  <text x="22" y="168" fill="#0f172a" font-size="12" class="mono">om@studio:~$ <tspan fill="#475569">ship_real_systems --no-fluff</tspan></text>
+  <rect x="336" y="157" width="8" height="14" rx="1" fill="#2563eb" class="cursor" />
+</svg>
