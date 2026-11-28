@@ -1,55 +1,76 @@
 <p align="center">
-  <img src="header.svg" alt="Om Panchal - Full-Stack &amp; Systems Engineer" width="850" />
+  <img src="header.svg" alt="Om Panchal — Software, AI &amp; Cybersecurity Engineer" width="850" />
 </p>
-
-### Overview
-
-I am a **Full-Stack &amp; Systems Engineer** specializing in agentic AI architecture, serverless developer tooling, and financial software. My work focuses on building high-performance, low-latency web platforms and bridging open-weight models with practical production workflows:
-
-* **Autonomous AI Architecture:** Reference Model Context Protocol (MCP) servers, multi-platform agent harnesses, and low-latency inference routing.
-* **Serverless Developer Tooling:** Browser-native workstations that eliminate backend costs and operational overhead without sacrificing speed.
-* **Domain Platforms:** Specialized financial reconciliation workflows for Indian SMEs and astronomical computation engines on Cloudflare Workers.
-
----
-
-### Featured Systems &amp; Applications
-
-| Project | Architectural Domain | Description &amp; Key Technologies | Production Links |
-| :--- | :--- | :--- | :--- |
-| **[FreeLLM Hub](https://github.com/Omi811/freellm-hub)** | Serverless AI Workstation | **Trial launch.** Browser-based multi-model AI workspace with chat and interactive code/HTML artifacts. Bring your own provider account; availability, quotas and charges depend on the provider. Features are being tested and refined.<br><sub>`JavaScript` • `Serverless` • `WebLLM` • `GitHub Pages`</sub> | [🚀 Live Workstation](https://omi811.github.io/freellm-hub/)<br>[📂 Source Repository](https://github.com/Omi811/freellm-hub) |
-| **[Omsetra](https://github.com/Omi811/omsetra)** | Fintech Reconciliation Workspace | Free-first automated reconciliation and collections workspace engineered for Indian founders, SMEs, and accountants. Provides automated ledger parsing, invoice discrepancy tracking, and payment reminders.<br><sub>`TypeScript` • `Next.js` • `Fintech Rails` • `Tailwind CSS`</sub> | [📊 Interactive Demo](https://astrobharat-studio.hp909145.chatgpt.site/demo)<br>[📂 Source Repository](https://github.com/Omi811/omsetra) |
-| **[VedaaChari](https://vedaachari.ompanchal.workers.dev)** | Astronomical Computation Platform | Production Vedic astrology and personal reflection platform deployed on Cloudflare Workers. Computes sidereal birth charts, Vimshottari Dasha periods, and astronomical Panchang with zero mandatory signup and local data ownership.<br><sub>`TypeScript` • `Cloudflare Workers` • `Astronomical Algorithms` • `SaaS`</sub> | [🚀 Production Platform](https://vedaachari.ompanchal.workers.dev)<br>[✨ Interactive Demo](https://vedaachari.ompanchal.workers.dev/report-demo) |
-| **[REA Developer Ecosystem](https://github.com/Omi811/rea-developer-ecosystem)** | Agentic Infrastructure &amp; Protocols | Reverse-engineered architecture blueprints and reference Model Context Protocol (MCP) servers for autonomous AI engineering environments.<br><sub>`TypeScript` • `MCP (Model Context Protocol)` • `Docker` • `Blueprints`</sub> | [🛠️ Architecture Specs](https://github.com/Omi811/rea-developer-ecosystem) |
-| **[Universal SEO Agent Suite](https://github.com/Omi811/universal-seo-agent-suite)** | Cross-Platform GEO Engine | Generative Engine Optimization (GEO) suite comprising 60+ hardened audit tools running across Google Antigravity, OpenAI Codex, and Claude Code to maximize citations in AI Overviews and Perplexity.<br><sub>`Python` • `SQLite` • `Agentic Workflows` • `MCP`</sub> | [🧭 Agent Suite Specs](https://github.com/Omi811/universal-seo-agent-suite) |
-
----
-
-### Technical Competencies
-
-| Layer | Technologies &amp; Frameworks |
-| :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript (ESNext)` `Python 3.12` `SQL` `HTML5/CSS3` |
-| **AI &amp; Agent Systems** | `Model Context Protocol (MCP)` `Groq LPU Hardware Acceleration` `OpenRouter` `Streaming APIs (SSE)` |
-| **Frontend Architecture** | `React 19` `Next.js (App Router)` `Tailwind CSS` `Framer Motion` `Material-UI` |
-| **Backend &amp; Distributed Systems** | `Node.js` `Cloudflare Workers` `FastAPI` `Fastify/Express` `RESTful & JSON-RPC APIs` |
-| **Infrastructure &amp; Tooling** | `Docker` `Git` `GitHub Actions (CI/CD)` `Vercel` `SQLite` `PostgreSQL` |
-
----
-
-### Engineering Activity &amp; Metrics
 
 <p align="center">
-  <a href="https://github.com/Omi811?tab=repositories"><img src="assets/activity.svg" alt="Public GitHub activity snapshot; see card for update date" width="49%" /></a>
-  <a href="https://github.com/Omi811?tab=repositories"><img src="assets/languages.svg" alt="Primary language counts across original public repositories; not code-byte percentages" width="49%" /></a>
+  <a href="mailto:panchalom18102000@gmail.com"><img src="https://img.shields.io/badge/Email-panchalom18102000%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/om-panchal-3b33a3215/"><img src="https://img.shields.io/badge/LinkedIn-Om%20Panchal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://omi811.github.io"><img src="https://img.shields.io/badge/Portfolio-omi811.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Phone-%2B91%208104235964-10b981?style=flat-square" alt="Phone" />
+  <img src="https://img.shields.io/badge/Mumbai%2C%20India-Open%20to%20Roles-6366f1?style=flat-square" alt="Location" />
 </p>
 
-<sub>Repository-hosted public snapshots, dated on each card. Language mix counts non-fork repositories by their primary language. Refresh with the **Refresh public profile cards** workflow or `python scripts/refresh_profile.py`. [View current GitHub activity](https://github.com/Omi811?tab=overview).</sub>
+---
+
+### Professional Summary
+
+**Full-Stack, Agentic AI & Cybersecurity Engineer** with **2+ years of industry experience** delivering software-driven architectural workflows and production web applications. Specializes in **TypeScript/React**, **Python/Django REST Framework**, **Three.js WebGL**, **multi-model LLM & MCP tooling**, and **Azure cloud security automation**. Published **IJRASET** researcher in Azure SIEM and analytical problem solver (**200+ LeetCode** problems solved).
+
+---
+
+### Experience
+
+#### **Design Sense** — *Design & Business Development Executive*
+`Mumbai, India` · `August 2024 – August 2026`
+* Engineered 3D architectural visualization and CAD pipelines using **SketchUp, Revit, 3ds Max, and Blender**, streamlining concept-to-execution delivery.
+* Automated Bills of Quantities (BOQs), material schedules, and engineering drawings using structured Excel modeling and digital collaboration workflows.
+* Translated complex spatial and technical requirements into actionable deliverables across designers, site contractors, and enterprise builder clients.
+
+---
+
+### Featured Engineering Projects
+
+| Project | Domain &amp; Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[WMS Control](https://iit-test-wms-ui.pages.dev/)** | **Full-Stack Warehouse System**<br><sub>`React 18` · `TypeScript` · `Django DRF` · `PostgreSQL` · `Docker` · `Playwright`</sub> | 5×5 automated pallet floor with JWT RBAC (`Admin`, `Auditor`, `Technician`), atomic row-locked transfers (`select_for_update`), immutable `MovementLog` audit trail, 7-day analytics, CI/CD, and 10/10 passing unit + E2E tests. | [🚀 Live App](https://iit-test-wms-ui.pages.dev/)<br>[📂 UI Repo](https://github.com/Omi811/IIT-Test-wms-ui)<br>[⚙️ API Repo](https://github.com/Omi811/IIT-Test-wms-api) |
+| **ArchStudio PRO** | **3D Spatial &amp; CAD Workspace**<br><sub>`React 19` · `TypeScript` · `Three.js` · `Express` · `@google/genai`</sub> | ACESFilmic PBR 3D studio with real-time triangle/VRAM telemetry, batch QEM polygon decimation, KTX2/WebP optimization, and Universal CAD Bridge (`.DXF`, `.py`, `.ms`, `.rb`) backed by 26 unit tests. | [📂 GitHub](https://github.com/Omi811) |
+| **[FreeLLM Hub](https://github.com/Omi811/freellm-hub)** | **Serverless AI Workstation**<br><sub>`Vanilla JS (ESNext)` · `SSE Streaming` · `DOMPurify`</sub> | Zero-backend browser AI client supporting 42+ model presets (OpenRouter, Groq, Ollama/vLLM), 3-model benchmarking Arena, DeepThink reasoning parser, and sandboxed HTML/React artifacts canvas. | [🚀 Live App](https://omi811.github.io/freellm-hub/)<br>[📂 Source](https://github.com/Omi811/freellm-hub) |
+| **AgentWire** | **AI &amp; MCP Protocol Radar**<br><sub>`ESNext` · `JSON-RPC 2.0` · `Vanilla Edge`</sub> | High-speed static protocol radar indexing **3,185+ open-source AI agents and MCP servers** with instant client-side schema filtering and sub-15ms static loads. | [📂 GitHub](https://github.com/Omi811) |
+| **Cloud SIEM + AI Agents** | **Cloud Security Automation**<br><sub>`Azure Sentinel` · `PowerShell` · `Ollama` · `Mistral` · `DeepSeek R1`</sub> | Integrated Azure Sentinel SIEM with local/open LLM agents for automated alert triage, misconfiguration auditing, and PowerShell threat remediation workflows. | [📂 GitHub](https://github.com/Omi811) |
+| **KeySpect** | **DevSecOps Secrets Scanner**<br><sub>`Next.js` · `Express.js` · `Tailwind CSS` · `GenAI`</sub> | AI-augmented secrets scanner detecting hardcoded credential leaks across codebases with natural-language risk explanations and automated alerting hooks. | [📂 GitHub](https://github.com/Omi811) |
+
+---
+
+### Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages &amp; Frameworks** | `Python` · `TypeScript` · `JavaScript (ESNext)` · `Rust` · `Go` · `C/C++` · `PowerShell` · `Bash` · `React 19` · `Next.js` · `Node.js` · `Express` · `FastAPI` · `Django / DRF` · `Three.js` · `PostgreSQL` · `MySQL` · `SQLite` · `Prisma` · `Tailwind CSS` |
+| **AI &amp; Agentic Systems** | `Model Context Protocol (MCP)` · `LangGraph` · `LangChain` · `Ollama` · `Mistral` · `DeepSeek LLMs` · `Groq / OpenRouter` · `SSE Streaming` · `GenAI` |
+| **Cybersecurity &amp; Cloud** | `Azure Sentinel (SIEM)` · `AWS (S3, EC2)` · `Cloudflare Workers & Pages` · `Render` · `Docker` · `GitHub Actions` · `Kali Linux` · `MITRE ATT&CK` · `OWASP Top 10` · `FortiGate` · `Wazuh` |
+| **3D &amp; CAD Engineering** | `Three.js WebGL PBR` · `Blender Python (bpy)` · `AutoCAD DXF` · `3ds Max MaxScript` · `SketchUp Ruby API` |
+
+---
+
+### Education, Certifications &amp; Honors
+
+* **B.Tech in Electronics &amp; Computer Science (Hons. in Machine Learning)** — *Shah &amp; Anchor Kutchhi Engineering College, Mumbai* (`2021 – 2025` · CGPA: `7.07 / 10`)
+* **Certifications:** AWS Cloud Security Fundamentals · AWS Cloud Technical Essentials · MERN Stack Bootcamp · SOAR for Enterprise Security · SIEM in Azure
+* **Publication:** *Implementing SIEM in Microsoft Azure* (`IJRASET61367`) — Peer-reviewed paper on cloud-native SIEM architecture and security monitoring
+* **Competitive &amp; Academic:** **200+ LeetCode** problems solved · **1st in Class, State Rank 14** — International Physics Olympiad 2019
+
+---
+
+### GitHub Activity &amp; Language Snapshot
+
+<p align="center">
+  <a href="https://github.com/Omi811?tab=repositories"><img src="assets/activity.svg" alt="Public GitHub activity snapshot" width="49%" /></a>
+  <a href="https://github.com/Omi811?tab=repositories"><img src="assets/languages.svg" alt="Primary language distribution" width="49%" /></a>
+</p>
 
 ---
 
 ### Support &amp; Open-Source Patronage
-
-If you find my open-source AI tooling, serverless applications, or architectural blueprints useful, you can support continuous maintenance and cloud infrastructure:
 
 <p align="center">
   <a href="https://buymeacoffee.com/panchalom1w" target="_blank">
@@ -61,8 +82,6 @@ If you find my open-source AI tooling, serverless applications, or architectural
   </a>
 </p>
 
----
-
 <p align="center">
-  <sub>© 2026 Om Panchal · Open to high-impact software engineering roles and technical collaborations.</sub>
+  <sub>© 2026 Om Panchal · Open to high-impact Full-Stack, AI &amp; Security Engineering roles.</sub>
 </p>
