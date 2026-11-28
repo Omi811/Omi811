@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="224" viewBox="0 0 850 224" role="img" aria-labelledby="bento-light-title bento-light-desc">
+  <title id="bento-light-title">Om Panchal — Engineering Systems Bento (Light)</title>
+  <desc id="bento-light-desc">Key metrics and live production systems by Om Panchal.</desc>
+  <defs>
+    <linearGradient id="bg-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#eef2ff" />
+    </linearGradient>
+    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.15" />
+    </linearGradient>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      .dot-pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="222" rx="18" fill="url(#bg-grad-l)" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="20" y="42" width="810" height="1.5" fill="url(#accent-line-l)" />
+
+  <!-- Top Status Bar -->
+  <circle cx="28" cy="23" r="4.5" fill="#10b981" class="dot-pulse" />
+  <text x="41" y="27" fill="#047857" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">SYSTEMS ONLINE · OPEN TO FULL-STACK / AI / SECURITY ROLES</text>
+  <text x="826" y="27" text-anchor="end" fill="#475569" font-size="11" class="mono">2+ YRS EXP · B.TECH ECS · MUMBAI</text>
+
+  <!-- Card 1: WMS Control -->
+  <rect x="20" y="56" width="194" height="148" rx="12" fill="#ffffff" stroke="#93c5fd" />
+  <circle cx="36" cy="75" r="3.5" fill="#2563eb" class="dot-pulse" />
+  <text x="46" y="79" fill="#1d4ed8" font-size="10" font-weight="700" class="mono">LIVE · CLOUDFLARE + RENDER</text>
+  <text x="34" y="106" fill="#0f172a" font-size="16" font-weight="700" class="sans">WMS Control</text>
+  <text x="34" y="126" fill="#475569" font-size="11.5" class="sans">5×5 Automated Floor</text>
+  <text x="34" y="144" fill="#475569" font-size="11.5" class="sans">React TS · Django · Postgres</text>
+  <rect x="34" y="164" width="104" height="22" rx="11" fill="#dcfce7" stroke="#16a34a" stroke-width="0.8" />
+  <text x="86" y="179" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="700" class="mono">10/10 TESTS</text>
+
+  <!-- Card 2: ArchStudio PRO -->
+  <rect x="225" y="56" width="194" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="239" y="79" fill="#4f46e5" font-size="10" font-weight="700" class="mono">3D · CAD INTEROP</text>
+  <text x="239" y="106" fill="#0f172a" font-size="16" font-weight="700" class="sans">ArchStudio PRO</text>
+  <text x="239" y="126" fill="#475569" font-size="11.5" class="sans">Three.js PBR + QEM</text>
+  <text x="239" y="144" fill="#475569" font-size="11.5" class="sans">DXF · Blender · 3ds Max</text>
+  <rect x="239" y="164" width="104" height="22" rx="11" fill="#e0e7ff" stroke="#4f46e5" stroke-width="0.8" />
+  <text x="291" y="179" text-anchor="middle" fill="#3730a3" font-size="10.5" font-weight="700" class="mono">26 UNIT TESTS</text>
+
+  <!-- Card 3: FreeLLM & AgentWire -->
+  <rect x="430" y="56" width="194" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="444" y="79" fill="#b45309" font-size="10" font-weight="700" class="mono">AI · MCP INFRA</text>
+  <text x="444" y="106" fill="#0f172a" font-size="16" font-weight="700" class="sans">FreeLLM &amp; Radar</text>
+  <text x="444" y="126" fill="#475569" font-size="11.5" class="sans">42+ LLM Model Presets</text>
+  <text x="444" y="144" fill="#475569" font-size="11.5" class="sans">3,185+ MCP Servers</text>
+  <rect x="444" y="164" width="112" height="22" rx="11" fill="#fef3c7" stroke="#d97706" stroke-width="0.8" />
+  <text x="500" y="179" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="700" class="mono">SUB-15MS EDGE</text>
+
+  <!-- Card 4: Research & Credentials -->
+  <rect x="635" y="56" width="195" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="649" y="79" fill="#be185d" font-size="10" font-weight="700" class="mono">SECURITY · RESEARCH</text>
+  <text x="649" y="106" fill="#0f172a" font-size="16" font-weight="700" class="sans">Azure SIEM + AI</text>
+  <text x="649" y="126" fill="#475569" font-size="11.5" class="sans">IJRASET61367 Published</text>
+  <text x="649" y="144" fill="#475569" font-size="11.5" class="sans">Physics Olympiad Rank 14</text>
+  <rect x="649" y="164" width="116" height="22" rx="11" fill="#fce7f3" stroke="#db2777" stroke-width="0.8" />
+  <text x="707" y="179" text-anchor="middle" fill="#9d174d" font-size="10.5" font-weight="700" class="mono">200+ LEETCODE</text>
+</svg>

@@ -10,6 +10,14 @@
   <img src="https://img.shields.io/badge/Mumbai%2C%20India-Open%20to%20Roles-6366f1?style=flat-square" alt="Location" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/bento-light.svg" />
+    <img src="assets/bento-dark.svg" alt="Om Panchal — Engineering Systems Bento" width="850" />
+  </picture>
+</p>
+
 ---
 
 ### Professional Summary
@@ -39,6 +47,20 @@
 | **Cloud SIEM + AI Agents** | **Cloud Security Automation**<br><sub>`Azure Sentinel` · `PowerShell` · `Ollama` · `Mistral` · `DeepSeek R1`</sub> | Integrated Azure Sentinel SIEM with local/open LLM agents for automated alert triage, misconfiguration auditing, and PowerShell threat remediation workflows. | [📂 GitHub](https://github.com/Omi811) |
 | **KeySpect** | **DevSecOps Secrets Scanner**<br><sub>`Next.js` · `Express.js` · `Tailwind CSS` · `GenAI`</sub> | AI-augmented secrets scanner detecting hardcoded credential leaks across codebases with natural-language risk explanations and automated alerting hooks. | [📂 GitHub](https://github.com/Omi811) |
 
+<details>
+<summary><strong>🔍 Architecture &amp; Engineering Deep-Dive (Click to expand)</strong></summary>
+
+* **WMS Control (Concurrency &amp; Security):**
+  * **Why JWT over cross-origin cookies?** Decouples the Cloudflare Pages SPA from the Render Django API across HTTPS origins without CSRF/cookie `SameSite` friction.
+  * **Race-Condition Prevention:** `Pallet.location` uses a DB-level `OneToOneField`, and `load`/`unload` run inside `transaction.atomic()` with `select_for_update()` row locking.
+  * **Auditability:** Unloading removes active stock from `A1` while writing an immutable `MovementLog` record (`LOAD`/`UNLOAD`, actor, timestamp) for the Auditor Dashboard.
+* **ArchStudio PRO (3D Pipeline):**
+  * Combines Three.js ACESFilmic PBR shaders with batch QEM polygon decimation and generates native scripts for AutoCAD, Blender, 3ds Max, and SketchUp.
+* **Cloud SIEM + AI Agents:**
+  * Bridges Azure Sentinel alerts with local Ollama/DeepSeek R1 inference for private, zero-egress triage and PowerShell remediation.
+
+</details>
+
 ---
 
 ### Technical Skills
@@ -67,6 +89,8 @@
   <a href="https://github.com/Omi811?tab=repositories"><img src="assets/activity.svg" alt="Public GitHub activity snapshot" width="49%" /></a>
   <a href="https://github.com/Omi811?tab=repositories"><img src="assets/languages.svg" alt="Primary language distribution" width="49%" /></a>
 </p>
+
+<sub>Auto-updated weekly via GitHub Actions (<code>.github/workflows/refresh-profile.yml</code> &amp; <code>scripts/refresh_profile.py</code>).</sub>
 
 ---
 
