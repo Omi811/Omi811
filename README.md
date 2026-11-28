@@ -1,14 +1,47 @@
 <p align="center">
-  <img src="header.svg" alt="Om Panchal — Software, AI &amp; Cybersecurity Engineer" width="850" />
+  <img src="header.svg" alt="Om Panchal — Full-Stack, Agentic AI &amp; Cybersecurity Engineer" width="850" />
 </p>
 
 <p align="center">
-  <a href="mailto:panchalom18102000@gmail.com"><img src="https://img.shields.io/badge/Email-panchalom18102000%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/om-panchal-3b33a3215/"><img src="https://img.shields.io/badge/LinkedIn-Om%20Panchal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://omi811.github.io"><img src="https://img.shields.io/badge/Portfolio-omi811.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Phone-%2B91%208104235964-10b981?style=flat-square" alt="Phone" />
-  <img src="https://img.shields.io/badge/Mumbai%2C%20India-Open%20to%20Roles-6366f1?style=flat-square" alt="Location" />
+  <a href="https://omi811.github.io/dashy/"><img src="https://img.shields.io/badge/Dashy-Command%20Center-00d0e2?style=flat-square&logoColor=black" alt="Dashy Command Center" /></a>
+  <a href="https://omi811.github.io/evolution/"><img src="https://img.shields.io/badge/Edition-Evolution-dda67e?style=flat-square" alt="Evolution Edition" /></a>
+  <a href="https://www.linkedin.com/in/om-panchal-3b33a3215/"><img src="https://img.shields.io/badge/LinkedIn-Om%20Panchal-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:panchalom18102000@gmail.com"><img src="https://img.shields.io/badge/Email-panchalom18102000%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Mumbai%2C%20India-Open%20to%20Roles-10b981?style=flat-square" alt="Location" />
 </p>
+
+<p align="center">
+  <sub>
+    <a href="#overview">Overview</a> ·
+    <a href="#featured-engineering-systems">Systems</a> ·
+    <a href="#technical-stack">Stack</a> ·
+    <a href="#experience--credentials">Credentials</a> ·
+    <a href="#github-telemetry">Telemetry</a> ·
+    <a href="https://omi811.github.io/dashy/">Dashy Command Center ↗</a>
+  </sub>
+</p>
+
+---
+
+### Overview
+
+<table>
+  <tr>
+    <td width="66%" valign="top">
+      <p><strong>Full-Stack, Agentic AI &amp; Cybersecurity Engineer</strong> with <strong>2+ years of industry experience</strong> building production web apps, 3D CAD pipelines, and zero-bloat autonomous systems.</p>
+      <ul>
+        <li><strong>Building:</strong> <a href="https://omi811.github.io/freellm-hub/">FreeLLM Hub</a>, <a href="https://omi811.github.io/agentwire/">AgentWire</a>, <a href="https://omi811.github.io/omsetra/">Omsetra</a> &amp; <a href="https://iit-test-wms-ui.pages.dev/">WMS Control</a></li>
+        <li><strong>Collaborating on:</strong> TypeScript/React, Python/Django DRF, MCP tooling &amp; Cloud Security</li>
+        <li><strong>Problem Solving:</strong> <strong>200+ LeetCode</strong> solved · Published <strong>IJRASET</strong> researcher in Azure SIEM</li>
+        <li><strong>Contact:</strong> <code>panchalom18102000@gmail.com</code> · <code>+91 8104235964</code></li>
+      </ul>
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <img src="https://octodex.github.com/images/gobbleotron.gif" width="220" alt="Om Panchal" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
@@ -17,6 +50,46 @@
     <img src="assets/bento-dark.svg" alt="Om Panchal — Engineering Systems Bento" width="850" />
   </picture>
 </p>
+
+---
+
+### Featured Engineering Systems
+
+| System | Domain &amp; Stack | Key Engineering Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[Dashy Studio](https://omi811.github.io/dashy/)** | **Command Center**<br><sub>`Dashy` · `Vue 3` · `Vite` · `REA` · `Ponytail`</sub> | Custom `omi811-studio` obsidian/cyan/copper startpage unifying all sovereign systems, apps &amp; live telemetry. | [🚀 Live App](https://omi811.github.io/dashy/) |
+| **[WMS Control](https://iit-test-wms-ui.pages.dev/)** | **Warehouse Automation**<br><sub>`React 18` · `TypeScript` · `Django DRF` · `PostgreSQL`</sub> | 5×5 pallet floor with JWT RBAC, atomic `select_for_update` transfers, `MovementLog` audit &amp; Playwright E2E. | [🚀 Live](https://iit-test-wms-ui.pages.dev/) · [UI](https://github.com/Omi811/IIT-Test-wms-ui) · [API](https://github.com/Omi811/IIT-Test-wms-api) |
+| **ArchStudio PRO** | **3D Spatial &amp; CAD**<br><sub>`React 19` · `Three.js` · `Express` · `@google/genai`</sub> | ACESFilmic PBR 3D studio with batch QEM polygon decimation &amp; Universal CAD Bridge (`.DXF`, `.py`, `.ms`, `.rb`). | [📂 Repo](https://github.com/Omi811/archstudio-pro) |
+| **[FreeLLM Hub](https://omi811.github.io/freellm-hub/)** | **Serverless AI Workstation**<br><sub>`ESNext` · `SSE Streaming` · `DOMPurify`</sub> | Zero-backend AI client with 42+ model presets, 3-model benchmarking Arena &amp; DeepThink parser. | [🚀 Live](https://omi811.github.io/freellm-hub/) · [Source](https://github.com/Omi811/freellm-hub) |
+| **[AgentWire](https://omi811.github.io/agentwire/)** | **AI &amp; MCP Radar**<br><sub>`ESNext` · `JSON-RPC 2.0`</sub> | Static protocol radar indexing **3,185+ AI agents &amp; MCP servers** with sub-15ms client-side filtering. | [🚀 Live](https://omi811.github.io/agentwire/) |
+| **[Omsetra](https://omi811.github.io/omsetra/)** | **Autonomous Finance**<br><sub>`Vanilla JS` · `Ledger` · `Fintech Rails`</sub> | High-contrast editorial financial &amp; ledger engine built for zero-bloat speed and reconciliation. | [🚀 Live](https://omi811.github.io/omsetra/) |
+| **[REA Ecosystem](https://omi811.github.io/rea/)** | **AST &amp; ReUI Layer**<br><sub>`REA` · `AST` · `ReUI`</sub> | Persistent AST code memory and zero-bloat ReUI architecture achieving Lighthouse 100/100. | [🚀 Live](https://omi811.github.io/rea/) |
+| **Cloud SIEM + AI Agents** | **Cloud Security**<br><sub>`Azure Sentinel` · `PowerShell` · `Ollama` · `DeepSeek R1`</sub> | Zero-egress alert triage, misconfiguration auditing &amp; automated PowerShell threat remediation. | [📂 GitHub](https://github.com/Omi811) |
+| **KeySpect** | **DevSecOps Scanner**<br><sub>`Next.js` · `Express.js` · `Tailwind CSS`</sub> | AI-augmented secrets scanner detecting hardcoded credential leaks with natural-language risk analysis. | [📂 GitHub](https://github.com/Omi811) |
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages &amp; Core** | `Python` · `TypeScript` · `JavaScript (ESNext)` · `Rust` · `Go` · `C/C++` · `PowerShell` · `Bash` |
+| **Web &amp; Backend** | `React 19` · `Next.js` · `Vue 3` · `Django / DRF` · `FastAPI` · `Node.js` · `Express` · `PostgreSQL` · `SQLite` · `Tailwind CSS` |
+| **AI &amp; Agentic Systems** | `Model Context Protocol (MCP)` · `LangGraph` · `LangChain` · `Ollama` · `DeepSeek` · `Groq / OpenRouter` · `SSE Streaming` |
+| **Cloud, Security &amp; 3D** | `Azure Sentinel (SIEM)` · `AWS` · `Cloudflare Workers & Pages` · `Docker` · `Three.js WebGL` · `Blender Python` · `AutoCAD DXF` |
+
+---
+
+### Experience &amp; Credentials
+
+* **Design &amp; Business Development Executive** — *Design Sense, Mumbai* (`Aug 2024 – Aug 2026`): Engineered 3D architectural/CAD pipelines (SketchUp, Revit, 3ds Max, Blender) and automated BOQs &amp; material schedules.
+* **B.Tech in Electronics &amp; Computer Science (Hons. in ML)** — *Shah &amp; Anchor Kutchhi Engineering College, Mumbai* (`2021 – 2025` · CGPA `7.07 / 10`).
+* **Publication &amp; Honors:** *Implementing SIEM in Microsoft Azure* (`IJRASET61367`) · **200+ LeetCode** · **State Rank 14** (International Physics Olympiad 2019).
+* **Certifications:** AWS Cloud Security Fundamentals · AWS Cloud Technical Essentials · SOAR for Enterprise Security · SIEM in Azure · MERN Stack.
+
+---
+
+### GitHub Telemetry
 
 <p align="center">
   <picture>
@@ -27,105 +100,18 @@
 </p>
 
 <p align="center">
-  <sub><a href="#professional-summary">Summary</a> · <a href="#experience">Experience</a> · <a href="#featured-engineering-projects">Projects</a> · <a href="#technical-skills">Skills</a> · <a href="#education-certifications--honors">Credentials</a> · <a href="https://iit-test-wms-ui.pages.dev/">Live WMS Demo ↗</a></sub>
-</p>
-
----
-
-### How I Build
-
-* **Zero-Fluff Systems:** Whether it's a sub-15ms static MCP radar (`AgentWire`) or a row-locked Django warehouse (`WMS Control`), I optimize for speed, correctness, and clean failure handling.
-* **AI Verified by Hand:** I build multi-model AI tooling (`FreeLLM Hub`, `Azure SIEM + LLM`) and back every production app with automated unit and Playwright E2E tests.
-* **Bridge Worlds:** Comfortable moving from **Three.js WebGL &amp; AutoCAD/Blender scripts** (`ArchStudio PRO`) to **cloud security** (`KeySpect`, `Azure Sentinel`) and **full-stack Django/React**.
-
----
-
-### Professional Summary
-
-**Full-Stack, Agentic AI & Cybersecurity Engineer** with **2+ years of industry experience** delivering software-driven architectural workflows and production web applications. Specializes in **TypeScript/React**, **Python/Django REST Framework**, **Three.js WebGL**, **multi-model LLM & MCP tooling**, and **Azure cloud security automation**. Published **IJRASET** researcher in Azure SIEM and analytical problem solver (**200+ LeetCode** problems solved).
-
----
-
-### Experience
-
-#### **Design Sense** — *Design & Business Development Executive*
-`Mumbai, India` · `August 2024 – August 2026`
-* Engineered 3D architectural visualization and CAD pipelines using **SketchUp, Revit, 3ds Max, and Blender**, streamlining concept-to-execution delivery.
-* Automated Bills of Quantities (BOQs), material schedules, and engineering drawings using structured Excel modeling and digital collaboration workflows.
-* Translated complex spatial and technical requirements into actionable deliverables across designers, site contractors, and enterprise builder clients.
-
----
-
-### Featured Engineering Projects
-
-| Project | Domain &amp; Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **[WMS Control](https://iit-test-wms-ui.pages.dev/)** | **Full-Stack Warehouse System**<br><sub>`React 18` · `TypeScript` · `Django DRF` · `PostgreSQL` · `Docker` · `Playwright`</sub> | 5×5 automated pallet floor with JWT RBAC (`Admin`, `Auditor`, `Technician`), atomic row-locked transfers (`select_for_update`), immutable `MovementLog` audit trail, 7-day analytics, CI/CD, and 10/10 passing unit + E2E tests. | [🚀 Live App](https://iit-test-wms-ui.pages.dev/)<br>[📂 UI Repo](https://github.com/Omi811/IIT-Test-wms-ui)<br>[⚙️ API Repo](https://github.com/Omi811/IIT-Test-wms-api) |
-| **ArchStudio PRO** | **3D Spatial &amp; CAD Workspace**<br><sub>`React 19` · `TypeScript` · `Three.js` · `Express` · `@google/genai`</sub> | ACESFilmic PBR 3D studio with real-time triangle/VRAM telemetry, batch QEM polygon decimation, KTX2/WebP optimization, and Universal CAD Bridge (`.DXF`, `.py`, `.ms`, `.rb`) backed by 26 unit tests. | [📂 GitHub](https://github.com/Omi811) |
-| **[FreeLLM Hub](https://github.com/Omi811/freellm-hub)** | **Serverless AI Workstation**<br><sub>`Vanilla JS (ESNext)` · `SSE Streaming` · `DOMPurify`</sub> | Zero-backend browser AI client supporting 42+ model presets (OpenRouter, Groq, Ollama/vLLM), 3-model benchmarking Arena, DeepThink reasoning parser, and sandboxed HTML/React artifacts canvas. | [🚀 Live App](https://omi811.github.io/freellm-hub/)<br>[📂 Source](https://github.com/Omi811/freellm-hub) |
-| **AgentWire** | **AI &amp; MCP Protocol Radar**<br><sub>`ESNext` · `JSON-RPC 2.0` · `Vanilla Edge`</sub> | High-speed static protocol radar indexing **3,185+ open-source AI agents and MCP servers** with instant client-side schema filtering and sub-15ms static loads. | [📂 GitHub](https://github.com/Omi811) |
-| **Cloud SIEM + AI Agents** | **Cloud Security Automation**<br><sub>`Azure Sentinel` · `PowerShell` · `Ollama` · `Mistral` · `DeepSeek R1`</sub> | Integrated Azure Sentinel SIEM with local/open LLM agents for automated alert triage, misconfiguration auditing, and PowerShell threat remediation workflows. | [📂 GitHub](https://github.com/Omi811) |
-| **KeySpect** | **DevSecOps Secrets Scanner**<br><sub>`Next.js` · `Express.js` · `Tailwind CSS` · `GenAI`</sub> | AI-augmented secrets scanner detecting hardcoded credential leaks across codebases with natural-language risk explanations and automated alerting hooks. | [📂 GitHub](https://github.com/Omi811) |
-
-<details>
-<summary><strong>🔍 Architecture &amp; Engineering Deep-Dive (Click to expand)</strong></summary>
-
-* **WMS Control (Concurrency &amp; Security):**
-  * **Why JWT over cross-origin cookies?** Decouples the Cloudflare Pages SPA from the Render Django API across HTTPS origins without CSRF/cookie `SameSite` friction.
-  * **Race-Condition Prevention:** `Pallet.location` uses a DB-level `OneToOneField`, and `load`/`unload` run inside `transaction.atomic()` with `select_for_update()` row locking.
-  * **Auditability:** Unloading removes active stock from `A1` while writing an immutable `MovementLog` record (`LOAD`/`UNLOAD`, actor, timestamp) for the Auditor Dashboard.
-* **ArchStudio PRO (3D Pipeline):**
-  * Combines Three.js ACESFilmic PBR shaders with batch QEM polygon decimation and generates native scripts for AutoCAD, Blender, 3ds Max, and SketchUp.
-* **Cloud SIEM + AI Agents:**
-  * Bridges Azure Sentinel alerts with local Ollama/DeepSeek R1 inference for private, zero-egress triage and PowerShell remediation.
-
-</details>
-
----
-
-### Technical Skills
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages &amp; Frameworks** | `Python` · `TypeScript` · `JavaScript (ESNext)` · `Rust` · `Go` · `C/C++` · `PowerShell` · `Bash` · `React 19` · `Next.js` · `Node.js` · `Express` · `FastAPI` · `Django / DRF` · `Three.js` · `PostgreSQL` · `MySQL` · `SQLite` · `Prisma` · `Tailwind CSS` |
-| **AI &amp; Agentic Systems** | `Model Context Protocol (MCP)` · `LangGraph` · `LangChain` · `Ollama` · `Mistral` · `DeepSeek LLMs` · `Groq / OpenRouter` · `SSE Streaming` · `GenAI` |
-| **Cybersecurity &amp; Cloud** | `Azure Sentinel (SIEM)` · `AWS (S3, EC2)` · `Cloudflare Workers & Pages` · `Render` · `Docker` · `GitHub Actions` · `Kali Linux` · `MITRE ATT&CK` · `OWASP Top 10` · `FortiGate` · `Wazuh` |
-| **3D &amp; CAD Engineering** | `Three.js WebGL PBR` · `Blender Python (bpy)` · `AutoCAD DXF` · `3ds Max MaxScript` · `SketchUp Ruby API` |
-
----
-
-### Education, Certifications &amp; Honors
-
-* **B.Tech in Electronics &amp; Computer Science (Hons. in Machine Learning)** — *Shah &amp; Anchor Kutchhi Engineering College, Mumbai* (`2021 – 2025` · CGPA: `7.07 / 10`)
-* **Certifications:** AWS Cloud Security Fundamentals · AWS Cloud Technical Essentials · MERN Stack Bootcamp · SOAR for Enterprise Security · SIEM in Azure
-* **Publication:** *Implementing SIEM in Microsoft Azure* (`IJRASET61367`) — Peer-reviewed paper on cloud-native SIEM architecture and security monitoring
-* **Competitive &amp; Academic:** **200+ LeetCode** problems solved · **1st in Class, State Rank 14** — International Physics Olympiad 2019
-
----
-
-### GitHub Activity &amp; Language Snapshot
-
-<p align="center">
   <a href="https://github.com/Omi811?tab=repositories"><img src="assets/activity.svg" alt="Public GitHub activity snapshot" width="49%" /></a>
   <a href="https://github.com/Omi811?tab=repositories"><img src="assets/languages.svg" alt="Primary language distribution" width="49%" /></a>
 </p>
 
-<sub>Auto-updated weekly via GitHub Actions (<code>.github/workflows/refresh-profile.yml</code> &amp; <code>scripts/refresh_profile.py</code>).</sub>
-
 ---
 
-### Support &amp; Open-Source Patronage
-
 <p align="center">
-  <a href="https://buymeacoffee.com/panchalom1w" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="42" style="height: 42px !important; width: 178px !important;" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://omi811.github.io/support.html#qr" target="_blank">
-    <img src="https://img.shields.io/badge/Patronage%20Portal-UPI%20%26%20Cards-38bdf8?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" height="42" />
-  </a>
+  <a href="https://buymeacoffee.com/panchalom1w" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="40" /></a>
+  &nbsp;&nbsp;
+  <a href="https://omi811.github.io/support.html#qr" target="_blank"><img src="https://img.shields.io/badge/Patronage%20Portal-UPI%20%26%20Cards-38bdf8?style=for-the-badge&logo=cloudflare&logoColor=white" height="40" /></a>
 </p>
 
 <p align="center">
-  <sub>© 2026 Om Panchal · Built in Mumbai with TypeScript, Python, Three.js, and too much coffee.</sub>
+  <sub>Auto-updated weekly via GitHub Actions (<code>.github/workflows/refresh-profile.yml</code>) · © 2026 Om Panchal</sub>
 </p>
