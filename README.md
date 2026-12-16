@@ -31,7 +31,7 @@
     <td width="66%" valign="top">
       <p><strong>Full-Stack, Agentic AI &amp; Cybersecurity Engineer</strong> with <strong>2+ years of industry experience</strong> building production web apps, 3D CAD pipelines, and zero-bloat autonomous systems.</p>
       <ul>
-        <li><strong>Building:</strong> <a href="https://omi811.github.io/freellm-hub/">FreeLLM Hub</a>, <a href="https://omi811.github.io/agentwire/">AgentWire</a>, <a href="https://omi811.github.io/omsetra/">Omsetra</a> &amp; <a href="https://iit-test-wms-ui.pages.dev/">WMS Control</a></li>
+        <li><strong>Building:</strong> <strong>Getup Pro</strong>, <strong>Bingbox</strong>, <a href="https://omi811.github.io/freellm-hub/">FreeLLM Hub</a>, <a href="https://omi811.github.io/agentwire/">AgentWire</a>, <a href="https://omi811.github.io/omsetra/">Omsetra</a> &amp; <a href="https://iit-test-wms-ui.pages.dev/">WMS Control</a></li>
         <li><strong>Collaborating on:</strong> TypeScript/React, Python/Django DRF, MCP tooling &amp; Cloud Security</li>
         <li><strong>Problem Solving:</strong> <strong>200+ LeetCode</strong> solved · Published <strong>IJRASET</strong> researcher in Azure SIEM</li>
         <li><strong>Contact:</strong> <code>panchalom18102000@gmail.com</code> · <code>+91 8104235964</code></li>
@@ -57,6 +57,8 @@
 
 | System | Domain &amp; Stack | Key Engineering Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **Getup Pro** | **Construction &amp; Interior ERP**<br><sub>`Go` · `React 19` · `PostgreSQL` · `Rust` · `Ruby` · `Capacitor`</sub> | End-to-end turnkey delivery ERP with 2D/3D CAD viewer (`.DWG`/`.DXF`/`.OBJ`), Auto-PO procurement, GRNs, RA Bills, Tally XML, WBS Gantt, Snags, Team Chat &amp; GetupPro AI. | 🔒 Private SaaS |
+| **Bingbox (WWH Bingbox2)** | **Multi-Model AI Super App**<br><sub>`Next.js 14` · `TypeScript` · `Tailwind CSS` · `BYOK Gateway`</sub> | Unified AI workspace orchestrating **69+ LLMs**, 11 image &amp; 15 video engines with 2/4-Way Model Arena, OmniRoute auto-routing, 5 creation studios &amp; target inspector. | 🔒 Private Prod |
 | **[Dashy Studio](https://omi811.github.io/dashy/)** | **Command Center**<br><sub>`Dashy` · `Vue 3` · `Vite` · `REA` · `Ponytail`</sub> | Custom `omi811-studio` obsidian/cyan/copper startpage unifying all sovereign systems, apps &amp; live telemetry. | [🚀 Live App](https://omi811.github.io/dashy/) |
 | **[WMS Control](https://iit-test-wms-ui.pages.dev/)** | **Warehouse Automation**<br><sub>`React 18` · `TypeScript` · `Django DRF` · `PostgreSQL`</sub> | 5×5 pallet floor with JWT RBAC, atomic `select_for_update` transfers, `MovementLog` audit &amp; Playwright E2E. | [🚀 Live](https://iit-test-wms-ui.pages.dev/) · [UI](https://github.com/Omi811/IIT-Test-wms-ui) · [API](https://github.com/Omi811/IIT-Test-wms-api) |
 | **ArchStudio PRO** | **3D Spatial &amp; CAD**<br><sub>`React 19` · `Three.js` · `Express` · `@google/genai`</sub> | ACESFilmic PBR 3D studio with batch QEM polygon decimation &amp; Universal CAD Bridge (`.DXF`, `.py`, `.ms`, `.rb`). | [📂 Repo](https://github.com/Omi811/archstudio-pro) |
@@ -73,10 +75,10 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages &amp; Core** | `Python` · `TypeScript` · `JavaScript (ESNext)` · `Rust` · `Go` · `C/C++` · `PowerShell` · `Bash` |
-| **Web &amp; Backend** | `React 19` · `Next.js` · `Vue 3` · `Django / DRF` · `FastAPI` · `Node.js` · `Express` · `PostgreSQL` · `SQLite` · `Tailwind CSS` |
+| **Languages &amp; Core** | `Python` · `TypeScript` · `JavaScript (ESNext)` · `Go` · `Rust` · `Ruby` · `C/C++` · `PowerShell` · `Bash` |
+| **Web &amp; Backend** | `React 19` · `Next.js 14` · `Vue 3` · `Django / DRF` · `FastAPI` · `Node.js` · `Express` · `PostgreSQL` · `SQLite` · `Capacitor (Android/iOS)` · `Tailwind CSS` |
 | **AI &amp; Agentic Systems** | `Model Context Protocol (MCP)` · `LangGraph` · `LangChain` · `Ollama` · `DeepSeek` · `Groq / OpenRouter` · `SSE Streaming` |
-| **Cloud, Security &amp; 3D** | `Azure Sentinel (SIEM)` · `AWS` · `Cloudflare Workers & Pages` · `Docker` · `Three.js WebGL` · `Blender Python` · `AutoCAD DXF` |
+| **Cloud, Security &amp; 3D** | `Azure Sentinel (SIEM)` · `AWS` · `Cloudflare Workers, Pages & AI Gateway` · `Docker` · `Three.js WebGL` · `Blender Python` · `AutoCAD DWG/DXF` |
 
 ---
 
