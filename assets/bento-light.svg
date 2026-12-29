@@ -1,90 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="360" viewBox="0 0 850 360" role="img" aria-labelledby="bento-light-title bento-light-desc">
-  <title id="bento-light-title">Om Panchal — Engineering Systems Bento (Light)</title>
-  <desc id="bento-light-desc">Key metrics and live production systems by Om Panchal.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="364" viewBox="0 0 880 364" role="img" aria-labelledby="bento-l-title bento-l-desc">
+  <title id="bento-l-title">Om Panchal — Selected Systems (Light)</title>
+  <desc id="bento-l-desc">Six selected public, demo, and private engineering projects by Om Panchal.</desc>
   <defs>
-    <linearGradient id="bg-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="100%" stop-color="#eef2ff" />
-    </linearGradient>
-    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.15" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.15" />
-    </linearGradient>
     <style>
-      @keyframes pulse {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(1.25); }
-      }
-      .dot-pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s ease-in-out infinite; }
-      .mono { font-family: "SF Mono", "SFMono-Regular", ui-monospace, Menlo, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Compact", sans-serif; }
-      .serif { font-family: "Fraunces", "New York", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="848" height="358" rx="18" fill="url(#bg-grad-l)" stroke="#cbd5e1" stroke-width="1.5" />
-  <rect x="20" y="42" width="810" height="1.5" fill="url(#accent-line-l)" />
+  <!-- Section Eyebrow -->
+  <text x="2" y="18" fill="#57606a" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">SELECTED SYSTEMS</text>
+  <text x="878" y="18" text-anchor="end" fill="#6e7781" font-size="10" letter-spacing="0.8" class="mono">LIVE · PUBLIC · PRIVATE STATUS</text>
 
-  <!-- Top Status Bar -->
-  <circle cx="28" cy="23" r="4.5" fill="#10b981" class="dot-pulse" />
-  <text x="41" y="27" fill="#047857" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">SYSTEMS ONLINE · OPEN TO FULL-STACK / AI / SECURITY ROLES</text>
-  <text x="826" y="27" text-anchor="end" fill="#475569" font-size="11" class="mono">2+ YRS EXP · B.TECH ECS · MUMBAI</text>
+  <!-- Row 1, Card 01: WMS Control -->
+  <g transform="translate(0, 34)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#059669" />
+    <text x="31" y="27.5" fill="#047857" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">LIVE + CODE</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">01</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">WMS Control</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">5×5 shuttle floor with JWT RBAC</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">Atomic locks, audit log &amp; E2E tests</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#0369a1" font-size="10.2" class="mono">React TS · Django DRF · Postgres</text>
+  </g>
 
-  <!-- Row 1 Left: Getup Pro -->
-  <rect x="20" y="56" width="400" height="128" rx="12" fill="#ffffff" stroke="#fca5a5" />
-  <circle cx="36" cy="75" r="3.5" fill="#dc2626" class="dot-pulse" />
-  <text x="46" y="79" fill="#b91c1c" font-size="10" font-weight="700" class="mono">PRIVATE SAAS · CONSTRUCTION &amp; CAD ERP</text>
-  <text x="34" y="105" fill="#0f172a" font-size="17" font-weight="700" class="serif">Getup Pro</text>
-  <text x="34" y="125" fill="#334155" font-size="11.5" class="sans">Recce → CAD (.DWG/.OBJ) → BOQ → Auto-PO → RA Finance</text>
-  <text x="34" y="142" fill="#475569" font-size="11.5" class="sans">Go · React 19 · Postgres · Rust · Ruby · Android/iOS</text>
-  <rect x="34" y="154" width="166" height="20" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="0.8" />
-  <text x="117" y="168" text-anchor="middle" fill="#991b1b" font-size="10" font-weight="700" class="mono">TALLY XML · WBS GANTT</text>
+  <!-- Row 1, Card 02: Infinite CHS -->
+  <g transform="translate(300, 34)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#059669" />
+    <text x="31" y="27.5" fill="#047857" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">LIVE + CODE</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">02</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">Infinite CHS</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">Co-op housing society accounting</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">UPI QR billing &amp; TallyPrime XML</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#0369a1" font-size="10.2" class="mono">Next.js 14 · Prisma · TypeScript</text>
+  </g>
 
-  <!-- Row 1 Right: Bingbox -->
-  <rect x="430" y="56" width="400" height="128" rx="12" fill="#ffffff" stroke="#93c5fd" />
-  <circle cx="446" cy="75" r="3.5" fill="#2563eb" class="dot-pulse" />
-  <text x="456" y="79" fill="#1d4ed8" font-size="10" font-weight="700" class="mono">PRIVATE PROD · MULTI-MODEL AI WORKSPACE</text>
-  <text x="444" y="105" fill="#0f172a" font-size="17" font-weight="700" class="serif">Bingbox (WWH Bingbox2)</text>
-  <text x="444" y="125" fill="#334155" font-size="11.5" class="sans">69+ LLMs · 11 Image · 15 Video · 2/4-Way Model Arena</text>
-  <text x="444" y="142" fill="#475569" font-size="11.5" class="sans">Next.js 14 · TypeScript · OmniRoute · 5 Studios · BYOK</text>
-  <rect x="444" y="154" width="162" height="20" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="0.8" />
-  <text x="525" y="168" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="700" class="mono">95+ FRONTIER ENGINES</text>
+  <!-- Row 1, Card 03: ArchStudio PRO -->
+  <g transform="translate(600, 34)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#0284c7" />
+    <text x="31" y="27.5" fill="#0369a1" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">LIVE + DOCS</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">03</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">ArchStudio PRO</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">3D PBR workspace &amp; CAD bridge</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">DXF, Blender, 3ds Max &amp; SketchUp</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#475569" font-size="10.2" class="mono">Three.js · React · gh-pages</text>
+  </g>
 
-  <!-- Row 2 Card 1: WMS Control -->
-  <rect x="20" y="196" width="194" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
-  <circle cx="36" cy="215" r="3.5" fill="#2563eb" class="dot-pulse" />
-  <text x="46" y="219" fill="#1d4ed8" font-size="10" font-weight="700" class="mono">LIVE · CLOUDFLARE + RENDER</text>
-  <text x="34" y="246" fill="#0f172a" font-size="16.5" font-weight="700" class="serif">WMS Control</text>
-  <text x="34" y="266" fill="#475569" font-size="11.5" class="sans">5×5 Automated Floor</text>
-  <text x="34" y="284" fill="#475569" font-size="11.5" class="sans">React TS · Django · Postgres</text>
-  <rect x="34" y="304" width="104" height="22" rx="11" fill="#dcfce7" stroke="#16a34a" stroke-width="0.8" />
-  <text x="86" y="319" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="700" class="mono">10/10 TESTS</text>
+  <!-- Row 2, Card 04: FreeLLM & AgentWire -->
+  <g transform="translate(0, 202)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#0284c7" />
+    <text x="31" y="27.5" fill="#0369a1" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">LIVE DEMOS</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">04</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">FreeLLM &amp; AgentWire</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">Browser AI client (42+ presets)</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">Static MCP radar (3,185+ entries)</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#475569" font-size="10.2" class="mono">ESNext · SSE · Private source</text>
+  </g>
 
-  <!-- Row 2 Card 2: ArchStudio PRO -->
-  <rect x="225" y="196" width="194" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
-  <text x="239" y="219" fill="#4f46e5" font-size="10" font-weight="700" class="mono">3D · CAD INTEROP</text>
-  <text x="239" y="246" fill="#0f172a" font-size="16.5" font-weight="700" class="serif">ArchStudio PRO</text>
-  <text x="239" y="266" fill="#475569" font-size="11.5" class="sans">Three.js PBR + QEM</text>
-  <text x="239" y="284" fill="#475569" font-size="11.5" class="sans">DXF · Blender · 3ds Max</text>
-  <rect x="239" y="304" width="104" height="22" rx="11" fill="#e0e7ff" stroke="#4f46e5" stroke-width="0.8" />
-  <text x="291" y="319" text-anchor="middle" fill="#3730a3" font-size="10.5" font-weight="700" class="mono">26 UNIT TESTS</text>
+  <!-- Row 2, Card 05: Getup Pro & Bingbox -->
+  <g transform="translate(300, 202)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#8c959f" />
+    <text x="31" y="27.5" fill="#57606a" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">PRIVATE BUILDS</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">05</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">Getup Pro &amp; Bingbox</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">Construction/CAD ERP &amp; AI suite</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">Auto-PO, BOQ &amp; multi-model arena</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#475569" font-size="10.2" class="mono">Go · React 19 · Next.js · Postgres</text>
+  </g>
 
-  <!-- Row 2 Card 3: FreeLLM & AgentWire -->
-  <rect x="430" y="196" width="194" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
-  <text x="444" y="219" fill="#b45309" font-size="10" font-weight="700" class="mono">AI · MCP INFRA</text>
-  <text x="444" y="246" fill="#0f172a" font-size="16.5" font-weight="700" class="serif">FreeLLM &amp; Radar</text>
-  <text x="444" y="266" fill="#475569" font-size="11.5" class="sans">42+ LLM Model Presets</text>
-  <text x="444" y="284" fill="#475569" font-size="11.5" class="sans">3,185+ MCP Servers</text>
-  <rect x="444" y="304" width="112" height="22" rx="11" fill="#fef3c7" stroke="#d97706" stroke-width="0.8" />
-  <text x="500" y="319" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="700" class="mono">SUB-15MS EDGE</text>
-
-  <!-- Row 2 Card 4: Research & Credentials -->
-  <rect x="635" y="196" width="195" height="148" rx="12" fill="#ffffff" stroke="#cbd5e1" />
-  <text x="649" y="219" fill="#be185d" font-size="10" font-weight="700" class="mono">SECURITY · RESEARCH</text>
-  <text x="649" y="246" fill="#0f172a" font-size="16.5" font-weight="700" class="serif">Azure SIEM + AI</text>
-  <text x="649" y="266" fill="#475569" font-size="11.5" class="sans">IJRASET61367 Published</text>
-  <text x="649" y="284" fill="#475569" font-size="11.5" class="sans">Physics Olympiad Rank 14</text>
-  <rect x="649" y="304" width="116" height="22" rx="11" fill="#fce7f3" stroke="#db2777" stroke-width="0.8" />
-  <text x="707" y="319" text-anchor="middle" fill="#9d174d" font-size="10.5" font-weight="700" class="mono">200+ LEETCODE</text>
+  <!-- Row 2, Card 06: Omsetra & Security -->
+  <g transform="translate(600, 202)">
+    <rect x="0.75" y="0.75" width="278.5" height="146.5" rx="12" fill="#f8fafc" stroke="#d8dee4" stroke-width="1.25" />
+    <circle cx="22" cy="24" r="3" fill="#0284c7" />
+    <text x="31" y="27.5" fill="#0369a1" font-size="9.5" font-weight="600" letter-spacing="0.9" class="mono">DEMO + PAPER</text>
+    <text x="260" y="27.5" text-anchor="end" fill="#94a3b8" font-size="10" class="mono">06</text>
+    <text x="18" y="59" fill="#0f172a" font-size="17.5" font-weight="700" letter-spacing="-0.3" class="sans">Omsetra &amp; Security</text>
+    <text x="18" y="81" fill="#334155" font-size="12" class="sans">SME ledger &amp; reconciliation demo</text>
+    <text x="18" y="99" fill="#57606a" font-size="11.5" class="sans">Azure Sentinel SIEM · IJRASET61367</text>
+    <line x1="18" y1="115" x2="262" y2="115" stroke="#e2e8f0" stroke-width="1" />
+    <text x="18" y="134" fill="#475569" font-size="10.2" class="mono">200+ LeetCode · IPhO Rank 14</text>
+  </g>
 </svg>
